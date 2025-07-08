@@ -1,9 +1,9 @@
-## Benötigte Manager
+## Managers
 * BoardManager
 * InventoryManager
 * PlayerManager
 
-## Benötigte Klassen
+## Classes
 * Card
   * MoveCard
   * ActionCard
