@@ -1,1 +1,5 @@
-Welcome to the CardPartyGame wiki!
+
+***
+Klassen
+
+***
